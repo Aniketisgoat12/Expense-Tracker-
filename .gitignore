@@ -1,0 +1,16 @@
+# Bytes
+__pycache__/
+*.pyc
+
+# DB
+*.db
+expenses.db
+database/*.db
+
+# OS
+.DS_Store
+
+# Environments
+env/
+venv/
+.venv/
